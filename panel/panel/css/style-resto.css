@@ -1,0 +1,366 @@
+/*************************************************
+ * Nuevos ficheros                               *
+ ************************************************/ 
+
+fieldset {
+  border: 0 none;
+  margin: 0;
+  padding: 0;
+}
+.box710 {
+  background-color: #EEE;
+  
+  border: 1px solid #747474;
+  
+  border-radius: 5px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  
+  display: block;
+  margin: 0px auto 10px auto;
+  padding: 10px 0px;
+  position: relative;
+  width: 710px;
+}
+.box710 .account {
+  background: url("../images/account.png") no-repeat scroll left top transparent;
+}
+.box710 .info {
+  background: url("../images/info.png") no-repeat scroll left top transparent;
+}
+.box710 .address {
+  background: url("../images/address.png") no-repeat scroll left top transparent;
+}
+.box710 .molde {
+  background: url("../images/molde.png") no-repeat scroll left top transparent;
+}
+.box710 .tipotrabajo {
+  background: url("../images/tipotrabajo.png") no-repeat scroll left top transparent;
+}
+.box710 .rollo {
+  background: url("../images/rollo.png") no-repeat scroll left top transparent;
+}
+.box710 .autoclave {
+  background: url("../images/autoclave.png") no-repeat scroll left top transparent;
+}
+.box710 .icono {
+  display: block;
+  height: 29px;
+  left: 8px;
+  line-height: 29px;
+  position: absolute;
+  top: 5px;
+  width: 27px;
+}
+.box710 .icono span {
+  display: block;
+  line-height: 29px;
+  padding-left: 30px;
+  width: 630px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.box710 .campos {
+  margin-top: 25px;
+  margin-left: 10px;
+}
+.box710 .campos #title {
+  width: 120px;
+  position: relative;
+  display: inline-block;
+}
+.box710 .campos input[type="text"], .box710 .campos input[type="password"], .box710 .campos select {
+  width: 540px;
+}
+.box710 .campos label {
+  text-align: left;
+  display: block;
+  margin-bottom: 12px;
+  padding-left: 7px;
+  position: relative;
+}
+
+/*************************************************
+ * Archivos nuevos - Parte 2                     *
+ ************************************************/
+.mibox710 {
+  background-color: #EEE;
+  
+  border: 1px solid #747474;
+  
+  border-radius: 5px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  
+  display: block;
+  margin: 0px auto 10px auto;
+  padding: 10px 0px;
+  position: relative;
+  width: 710px;
+}
+.redback {
+  background-color: #F66 !important;
+}
+.inputlargo {
+  width: 544px !important;
+}
+.VMID {vertical-align: middle;}
+.mibox710 .tablas {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  margin-left: 10px;
+  width: 690px;
+  
+  border: 1px solid #949494;
+  
+  border-radius: 5px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+}
+.mibox710 .tablas td {vertical-align: top;}
+.mibox710 .tablas #title {
+  width: 120px;
+  position: relative;
+  display: inline-block;
+}
+.mibox710 .tablas input[type="text"], .mibox710 .tablas select {
+  width: 200px;
+}
+.mibox710 .tablas textarea {
+  width: 544px;
+  height: 70px;
+  resize: none;
+}
+.mibox710 .icono {
+  display: block;
+  height: 29px;
+  left: 8px;
+  line-height: 29px;
+  position: relative;
+  top: 5px;
+  width: 27px;
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: left top;
+  background-attachment: scroll;
+}
+.mibox710 .icono span {
+  display: block;
+  line-height: 29px;
+  padding-left: 30px;
+  width: 630px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+.mibox710 .button {
+  border: 1px solid #AAA;
+  
+  border-radius: 5px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  
+  background-color: #CCC;
+  background-repeat: no-repeat;
+  background-position: left top;
+  height: 24px;
+  padding-left: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.mibox710 #preciofinal {
+  color: #F00;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+/******** BOTONES *********/
+.mibox710 .generar {
+  background-image: url("../images/generate.png");
+}
+.mibox710 .print {
+  background-image: url("../images/print.png");
+}
+.mibox710 .anular {
+  background-image: url("../images/anular.png");
+}
+.mibox710 .upload {
+  background-image: url("../images/upload.png");
+}
+.mibox710 .download {
+  background-image: url("../images/download.png");
+}
+
+/******** ICONOS ********/
+.mibox710 .info {
+  background-image: url("../images/info.png");
+}
+.mibox710 .vehicle {
+  background-image: url("../images/vehicle.png");
+}
+.mibox710 .euro {
+  background-image: url("../images/euro.png");
+}
+.mibox710 .dollar {
+  background-image: url("../images/dollar.png");
+}
+.mibox710 .charge {
+  background-image: url("../images/charge.png");
+}
+.mibox710 .discharge {
+  background-image: url("../images/discharge.png");
+} 
+
+/*************************************************
+ * Modificacion ficheros                         *
+ ************************************************/
+.list710 {
+  background-color: #EEE;
+  
+  border: 1px solid #747474;
+  
+  border-radius: 5px;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  
+  display: block;
+  margin: 0px auto 10px auto;
+  padding: 10px 0px;
+  position: relative;
+  width: 710px;
+}
+.list710 .F {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0px;
+}
+.list710 .nav, .list710 .cab, .list710 .list {
+  height: 20px;
+}
+.list710 .nav td {
+  padding: 0px 10px 10px 5px;
+}
+.list710 .list td, .list710 .cab td {
+  padding: 4px 0px 4px 5px;
+}
+.list710 .nav input {margin-top: 10px;}
+.list710 .cab {
+  background-color: #DDD;
+  font-weight: bold;
+}
+.list710 #BUTvarios, .list710 #BUTuno {
+  float: right;
+}
+.list710 .BUTedit, .list710 .BUTreset, .list710 .BUTlock, .list710 .BUTdelete, .list710 .BUTfind {
+  border: 1px solid #AAA;
+  border-radius: 5px;
+  background-color: #CCC;
+  background-repeat: no-repeat;
+  background-position: left top;
+  height: 20px;
+  padding-left: 20px;
+  cursor: pointer;
+}
+.list710 .BUTup, .list710 .BUTdown {
+  border: 1px solid #AAA;
+  border-radius: 5px;
+  background-color: #CCC;
+  background-repeat: no-repeat;
+  background-position: left top;
+  height: 24px;
+  padding-left: 10px;
+  cursor: pointer;
+}
+.list710 .BUTedit {
+  background-image: url("../images/edit.png");
+}
+.list710 .BUTreset {
+  background-image: url("../images/reset.png");
+}
+.list710 .BUTlock {
+  background-image: url("../images/lock-unlock.png");
+  padding-left: 40px;
+}
+.list710 .BUTdelete {
+  background-image: url("../images/delete.png");
+}
+.list710 .BUTfind {
+  background-image: url("../images/search.png");
+}
+.list710 .BUTup {
+  background-image: url("../images/charge.png");
+}
+.list710 .BUTdown {
+  background-image: url("../images/discharge.png");
+}
+.list710 #pag {
+  text-align: center;
+  margin: 0px auto;
+  width: 100%;
+  padding: 10px 0px;
+}
+.list710 #pag a {
+  color: red;
+}
+/*************************************************
+ * CSS Comunes                                   *
+ ************************************************/
+.boton {
+  width: 156px;
+  height: 46px;
+  margin: 0px auto 0px auto;
+}
+.boton input {
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: left top;
+  border: 0px solid transparent;
+  margin: 0px;
+  padding: 0px;
+  width: 156px;
+  height: 46px;
+  cursor: pointer;
+}
+.boton .altaESP { background-image: url("../images/buttonnew.png"); }
+.boton .modESP { background-image: url("../images/buttonmod.png"); }
+ #upload_button {
+  width: 120px;
+  height: 35px;
+  text-align: center;
+  background-image: url("../images/boton.png");
+  color: #FFF;
+  font-weight: bold;
+  padding-top: 15px;
+  margin: auto;
+  font-size: 12px;
+}
+/*******************************************************************************
+ * Clases                                                                      *
+ ******************************************************************************/
+.center {text-align: center;}
+.tabed {padding-left: 15px;}
+.bold {font-weight: bold;}
+.boxfam {
+  float: left;
+  width: 160px;
+  background-color: #CCC;
+  border: 1px solid #777;
+  margin: 0px 20px 0px 0px;
+}
+hr {
+  border: 0px;
+  border-top: 1px solid #777;
+}
+
+#submit-icon {
+  background-image: url("../images/anyadir.png"); /* Change url to wanted image */
+  background-size: cover;
+  border: none;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  color: transparent;
+  margin-left:10px;
+  margin-bottom: 10px;
+}

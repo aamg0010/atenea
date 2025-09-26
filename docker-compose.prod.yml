@@ -1,0 +1,39 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "80:80"
+    depends_on:
+      - db
+    environment:
+      - DB_HOST=db
+      - DB_USER=magma_user
+      - DB_PASS=${DB_PASS:-superseguro}
+      - DB_NAME=magma
+    volumes:
+      - ./panel:/var/www/html/panel:ro
+    networks:
+      - app-network
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:-rootpassword}
+      - MYSQL_DATABASE=magma
+      - MYSQL_USER=magma_user
+      - MYSQL_PASSWORD=${DB_PASS:-superseguro}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./MIGRATIONS:/docker-entrypoint-initdb.d:ro
+    networks:
+      - app-network
+    restart: unless-stopped
+
+volumes:
+  db_data:
+
+networks:
+  app-network:

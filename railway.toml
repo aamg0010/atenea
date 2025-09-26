@@ -1,0 +1,7 @@
+[build]
+builder = "dockerfile"
+
+[deploy]
+healthcheckPath = "/panel/panel/"
+healthcheckTimeout = 300
+restartPolicyType = "always"
